@@ -14,3 +14,4 @@ elif product == 5:
     print("You selected Pack of gum. Thank you for your purchase!")
 else:
     print("Invalid input. Please select a number from 1 to 5.")
+print("Goodbye and come again!")
